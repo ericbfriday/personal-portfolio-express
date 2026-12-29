@@ -8,7 +8,7 @@ var cookieParser = require('cookie-parser');
 var bodyParser = require('body-parser');
 var index = require('./routes/index');
 var github = require('./routes/github');
-var babel = require("babel-core").transform("code", options);
+var babel = require("@babel/core").transform("code", options);
 
 var app = express();
 
